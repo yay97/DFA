@@ -8,7 +8,7 @@ Our **Dual Frequency-Aware (DFA)** framework combines low-frequency alignment, h
 
 [![Overview of the DFA framework](assets/dfa_framework.png)](method.pdf)
 
-*Overview of the DFA framework. Click the figure to view the PDF.*
+*Overview of the DFA framework.*
 
 ## Preparation
 
